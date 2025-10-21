@@ -1,101 +1,76 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ar" dir="rtl">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ShoeFlex - Premium Sports Shoes</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css">
+    <title>متجري الخاص للأحذية</title> <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <header>
-        <div class="container">
-            <h1 class="logo">ShoeFlex</h1>
-            <nav>
-                <ul>
-                    <li><a href="#">Home</a></li>
-                    <li><a href="#">Men's</a></li>
-                    <li><a href="#">Women's</a></li>
-                    <li><a href="#">Kids'</a></li>
-                    <li><a href="#">Sale</a></li>
-                </ul>
-            </nav>
-            <div class="nav-icons">
-                <a href="#"><i class="fas fa-search"></i></a>
-                <a href="#"><i class="fas fa-shopping-cart"></i></a>
-                <a href="#"><i class="fas fa-user"></i></a>
-            </div>
-        </div>
+    <header class="main-header">
+        <h1>متجر الأحذية الرياضية</h1> <nav>
+            <a href="#accueil">الرئيسية</a>
+            <a href="#produits">الأحذية</a> <a href="#contact">تواصل معنا</a>
+        </nav>
     </header>
 
-    <section class="hero">
-        <div class="hero-content">
-            <h2>New Season Arrivals</h2>
-            <p>Check out the latest and greatest in athletic footwear.</p>
-            <a href="#" class="cta-button">Shop Now</a>
-        </div>
-    </section>
+    <main>
+        <section id="produits" class="product-section">
+            <h2>اختر حذاءك الرياضي المفضل</h2> <div class="product-grid">
 
-    <main class="product-grid">
-        <div class="container">
-            <h2>Featured Products</h2>
-            <div class="products">
-                
                 <div class="product-card">
-                    <img src="images/shoe1.jpg" alt="Men's Running Pro">
-                    <h3>Men's Running Pro</h3>
-                    <p class="category">Men's Running</p>
-                    <p class="price">$120.00</p>
-                    <a href="#" class="btn">Add to Cart</a>
+                    <img src="sneaker_nike.jpg" alt="حذاء نايكي"> 
+                    <h3>حذاء نايكي "إير ماكس"</h3> <p class="price">9500 د.ج</p>
+                    <button>أضف للسلة</button>
                 </div>
 
                 <div class="product-card">
-                    <img src="images/shoe2.jpg" alt="Women's Court High">
-                    <h3>Women's Court High</h3>
-                    <p class="category">Women's Basketball</p>
-                    <p class="price">$145.00</p>
-                    <a href="#" class="btn">Add to Cart</a>
+                    <img src="sneaker_adidas.jpg" alt="حذاء أديداس">
+                    <h3>حذاء أديداس "الترا بوست"</h3> <p class="price">8800 د.ج</p>
+                    <button>أضف للسلة</button>
                 </div>
 
                 <div class="product-card">
-                    <img src="images/shoe3.jpg" alt="Unisex Trail Runner">
-                    <h3>Unisex Trail Runner</h3>
-                    <p class="category">Trail Running</p>
-                    <p class="price">$110.00</p>
-                    <a href="#" class="btn">Add to Cart</a>
-                </div>
-
-                <div class="product-card">
-                    <img src="images/shoe4.jpg" alt="Kids' SprintForce">
-                    <h3>Kids' SprintForce</h3>
-                    <p class="category">Kids' Athletic</p>
-                    <p class="price">$75.00</p>
-                    <a href="#" class="btn">Add to Cart</a>
+                    <img src="sneaker_puma.jpg" alt=nikeا">
+                 <h3>حذاء بوما "ريد بل"</h3> <p class="price">7500 د.ج</p>
+                    <button>أضف للسلة</button>
                 </div>
 
             </div>
-        </div>
+        </section>
+
+        <section id="contact" class="order-form-section">
+            <h2>نموذج الطلب السريع</h2>
+            <form>
+                <label for="full_name">الاسم الكامل:</label>
+                <input type="text" id="full_name" name="full_name" required>
+                
+                <label for="phone">رقم الهاتف:</label>
+                <input type="tel" id="phone" name="phone" required>
+                
+                <label for="address">العنوان:</label>
+                <input type="text" id="address" name="address" required>
+
+                <label for="size">المقاس:</label>
+                <select id="size" name="size" required>
+                    <option value="" disabled selected>اختر مقاساً</option>
+                    <option value="38">38</option>
+                    <option value="39">39</option>
+                    <option value="40">40</option>
+                    <option value="41">41</option>
+                    <option value="42">42</option>
+                    <option value="43">43</option>
+                    <option value="44">44</option>
+                    <option value="45">45</option>
+                </select>
+
+                <button type="submit" class="whatsapp-btn">اطلب عبر واتساب</button>
+            </form>
+        </section>
     </main>
 
     <footer>
-        <div class="container">
-            <div class="footer-links">
-                <ul>
-                    <li><a href="#">About Us</a></li>
-                    <li><a href="#">Contact</a></li>
-                    <li><a href="#">Shipping & Returns</a></li>
-                    <li><a href="#">FAQ</a></li>
-                </ul>
-            </div>
-            <div class="footer-social">
-                <a href="#"><i class="fab fa-facebook-f"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
-                <a href="#"><i class="fab fa-instagram"></i></a>
-            </div>
-            <p>&copy; 2025 ShoeFlex. All rights reserved.</p>
-        </div>
-    </footer>
+        <p>&copy; 2025 متجر الأحذية الرياضية. جميع الحقوق محفوظة.</p> </footer>
 
 </body>
 </html>
